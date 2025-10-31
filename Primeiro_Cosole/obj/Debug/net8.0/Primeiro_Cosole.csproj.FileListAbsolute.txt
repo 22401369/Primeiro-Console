@@ -1,0 +1,14 @@
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\bin\Debug\net8.0\Primeiro_Cosole.exe
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\bin\Debug\net8.0\Primeiro_Cosole.deps.json
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\bin\Debug\net8.0\Primeiro_Cosole.runtimeconfig.json
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\bin\Debug\net8.0\Primeiro_Cosole.dll
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\bin\Debug\net8.0\Primeiro_Cosole.pdb
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\obj\Debug\net8.0\Primeiro_Cosole.GeneratedMSBuildEditorConfig.editorconfig
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\obj\Debug\net8.0\Primeiro_Cosole.AssemblyInfoInputs.cache
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\obj\Debug\net8.0\Primeiro_Cosole.AssemblyInfo.cs
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\obj\Debug\net8.0\Primeiro_Cosole.csproj.CoreCompileInputs.cache
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\obj\Debug\net8.0\Primeiro_Cosole.dll
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\obj\Debug\net8.0\refint\Primeiro_Cosole.dll
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\obj\Debug\net8.0\Primeiro_Cosole.pdb
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\obj\Debug\net8.0\Primeiro_Cosole.genruntimeconfig.cache
+H:\LogP\Primeiro_Cosole\Primeiro_Cosole\obj\Debug\net8.0\ref\Primeiro_Cosole.dll

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "EXo4SaLsPaW5d5o0x/hCYoEH/XMGLBvmI/0BbDRyo5I+o3oInvUCAHQMIQ5Cl36bjrSb93S+AblOLjqg5Btb7w==",
+  "success": true,
+  "projectFilePath": "H:\\LogP\\Primeiro_Cosole\\Primeiro_Cosole\\Primeiro_Cosole.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\22401369\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.0\\microsoft.dotnet.ilcompiler.8.0.0.nupkg.sha512",
+    "C:\\Users\\22401369\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.0\\microsoft.net.illink.tasks.8.0.0.nupkg.sha512",
+    "C:\\Users\\22401369\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.0\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
